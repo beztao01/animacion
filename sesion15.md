@@ -6,9 +6,14 @@ nav_order: 16
 
 # Sesión 15
 
+- [Illuminating Engineering Society.](https://ies.org/)
+- [Nodo IES](https://docs.blender.org/manual/es/5.2/render/shader_nodes/textures/ies.html)
+- [Free IES Light Profiles](https://3dtexel.com/light-ies/) 
+- [Muestra de luz](https://3dtexel.com/product/light-ies-129/)  
 - Sistema de Luces en Blender
-- Renderizado por línea de comandos 
-- Pod
+
+- Renderizado por línea de comandos documentos estan en teams sesión 15
+
 
 ## Blackboard
 
